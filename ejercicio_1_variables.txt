@@ -1,0 +1,18 @@
+fun main() {
+   	val nombre: String = "Petra";
+    
+    var edad: Int? = null;
+    val mayoria_de_edad = 18;
+    
+    println("${edad ?: 0} es el valor actual de edad")
+    
+    if(edad ?:0 > mayoria_de_edad)
+    {
+        println("${nombre} es mayor de edad")
+    }
+    else
+    {
+        println("No es mayor de edad")
+    }
+    
+}
